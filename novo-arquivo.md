@@ -1,6 +1,7 @@
 # Meu Novo Arquivo
-Criado pelo agente em sáb 30 mai 2026 11:47:54 -03
+
+Este arquivo foi criado pelo agente como parte do exercício 1.4.
 
 ## Conteúdo
-- Este arquivo foi criado via terminal
-- Será enviado via Pull Request
+- Documentação inicial
+- Exemplo de uso do GitHub CLI
